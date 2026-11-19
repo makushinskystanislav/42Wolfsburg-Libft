@@ -3,12 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalpha.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wcorrea- <wcorrea-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2023/02/07 18:43:02 by wcorrea-          #+#    #+#             */
-/*   Updated: 2023/03/16 20:17:48 by wcorrea-         ###   ########.fr       */
+/*   Created: 2026-11-19 14:20:38 by smakushy          #+#    #+#             */
+/*   Updated: 2026-11-19 14:20:38 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isalpha(int c)
 {

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wcorrea- <wcorrea-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2023/02/07 18:43:02 by wcorrea-          #+#    #+#             */
-/*   Updated: 2023/03/16 19:28:17 by wcorrea-         ###   ########.fr       */
+/*   Created: 2026-11-19 14:20:07 by smakushy          #+#    #+#             */
+/*   Updated: 2026-11-19 14:20:07 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+#include "libft.h"
 
 int	ft_isalnum(int c)
 {

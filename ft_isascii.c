@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isascii.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wcorrea- <wcorrea-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2023/03/16 19:06:12 by wcorrea-          #+#    #+#             */
-/*   Updated: 2023/04/12 23:49:05 by wcorrea-         ###   ########.fr       */
+/*   Created: 2026-11-19 14:20:44 by smakushy          #+#    #+#             */
+/*   Updated: 2026-11-19 14:20:44 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+#include "libft.h"
 
 int	ft_isascii(int c)
 {

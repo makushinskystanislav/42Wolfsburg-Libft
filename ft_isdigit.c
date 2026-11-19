@@ -3,12 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isdigit.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wcorrea- <wcorrea-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2023/02/08 13:17:35 by wcorrea-          #+#    #+#             */
-/*   Updated: 2023/03/16 19:33:10 by wcorrea-         ###   ########.fr       */
+/*   Created: 2026-11-19 14:20:49 by smakushy          #+#    #+#             */
+/*   Updated: 2026-11-19 14:20:49 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isdigit(int c)
 {
