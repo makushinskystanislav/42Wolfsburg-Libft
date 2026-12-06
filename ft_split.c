@@ -42,6 +42,17 @@ static char **free_words(char **dst, size_t j)
 	free(dst);
 	return(NULL);
 }
+static char	*extract_word(char const *s, char c, size_t *i)
+{
+	size_t	start;
+
+	while (s[*i] && s[*i] == c)
+    		(*i)++;
+	start = *i;
+	while (s[*i] && s[*i] != c)
+    	(*i)++;
+	return(ft_substr(s, start, *i - start));
+}
 
 char	**ft_split(char const *s, char c)
 {
@@ -49,7 +60,6 @@ char	**ft_split(char const *s, char c)
 	size_t	count;
     size_t i;
 	size_t j;
-	size_t	start;
     i = 0;
 	j = 0;
 
@@ -59,12 +69,7 @@ char	**ft_split(char const *s, char c)
     	return(NULL);
 	while(count>j)
 	{
-		while (s[i] && s[i] == c)
-    		i++;
-		start = i;
-		while (s[i] && s[i] != c)
-    		i++;
-		dst[j] = ft_substr(s, start, i - start);
+		dst[j] = extract_word(s,  c, &i);
 		if(!dst[j])
 			return(free_words(dst,j));
 		j++;
