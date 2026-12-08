@@ -25,7 +25,7 @@ SRC = ft_isalnum.c \
 	  ft_strncmp.c \
 	  ft_memchr.c \
 	  ft_strnstr.c\
-	  ft_split.c \
+	  ft_itoa.c\
 
 OBJ = $(SRC:.c=.o)
 
