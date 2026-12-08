@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strjoin.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-12-03 15:30:23 by smakushy          #+#    #+#             */
-/*   Updated: 2026-12-03 15:30:23 by smakushy         ###   ########.fr       */
+/*   Created: 2026/12/03 15:30:23 by smakushy          #+#    #+#             */
+/*   Updated: 2026/12/08 15:26:04 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strjoin(char const *s1, char const *s2)

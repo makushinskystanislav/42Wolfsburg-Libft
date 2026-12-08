@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-11-22 12:54:11 by smakushy          #+#    #+#             */
-/*   Updated: 2026-11-22 12:54:11 by smakushy         ###   ########.fr       */
+/*   Created: 2026/11/22 12:54:11 by smakushy          #+#    #+#             */
+/*   Updated: 2026/12/08 15:25:58 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t len)

@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-11-21 20:37:44 by smakushy          #+#    #+#             */
-/*   Updated: 2026-11-21 20:37:44 by smakushy         ###   ########.fr       */
+/*   Created: 2026/11/21 20:37:44 by smakushy          #+#    #+#             */
+/*   Updated: 2026/12/08 15:26:14 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	*ft_memmove(void *dst, const void *src, size_t n)

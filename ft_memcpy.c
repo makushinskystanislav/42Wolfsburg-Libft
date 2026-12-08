@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-11-19 18:59:25 by smakushy          #+#    #+#             */
-/*   Updated: 2026-11-19 18:59:25 by smakushy         ###   ########.fr       */
+/*   Created: 2026/11/19 18:59:25 by smakushy          #+#    #+#             */
+/*   Updated: 2026/12/08 15:26:16 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	*ft_memcpy(void *dst, const void *src, size_t n)

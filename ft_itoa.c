@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-12-06 21:53:03 by smakushy          #+#    #+#             */
-/*   Updated: 2026-12-06 21:53:03 by smakushy         ###   ########.fr       */
+/*   Created: 2026/12/06 21:53:03 by smakushy          #+#    #+#             */
+/*   Updated: 2026/12/08 15:26:22 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 static size_t	count_digits(int n)

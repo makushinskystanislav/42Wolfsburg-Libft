@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-11-19 16:24:49 by smakushy          #+#    #+#             */
-/*   Updated: 2026-11-19 16:24:49 by smakushy         ###   ########.fr       */
+/*   Created: 2026/11/19 16:24:49 by smakushy          #+#    #+#             */
+/*   Updated: 2026/12/08 15:26:12 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	*ft_memset(void *s, int c, size_t n)

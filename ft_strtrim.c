@@ -3,12 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: smakushy <smakushy@student.42.fr>          #+#  +:+       +#+        */
+/*   By: smakushy <smakushy@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026-12-03 16:41:20 by smakushy          #+#    #+#             */
-/*   Updated: 2026-12-03 16:41:20 by smakushy         ###   ########.fr       */
+/*   Created: 2026/12/03 16:41:20 by smakushy          #+#    #+#             */
+/*   Updated: 2026/12/08 15:25:48 by smakushy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strtrim(char const *s1, char const *set)
