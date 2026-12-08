@@ -18,10 +18,6 @@ size_t	ft_strlcat(char *dst, const char *src, size_t len)
 	const unsigned char	*s;
 	size_t				dlen;
 
-	if (!dst)
-		return (0);
-	if (!src)
-		return (0);
 	if (len == 0)
 		return (ft_strlen(src));
 	d = (unsigned char *)dst;

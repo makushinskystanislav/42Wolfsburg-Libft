@@ -17,7 +17,7 @@ static size_t	count_digits(int n)
 
 	count = 0;
 	if (n < 0)
-	    count++;
+		count++;
 	if (n == 0)
 		return (1);
 	while (n != 0)
@@ -30,26 +30,27 @@ static size_t	count_digits(int n)
 
 char	*ft_itoa(int n)
 {
-    char *str;
+	char	*str;
 	size_t	count;
-	int digit;
-    count = count_digits(n);
-    str = malloc(count + 1);
-    if (!str)
-	    return (NULL);
-	if(n<0)
+	int		digit;
+
+	count = count_digits(n);
+	str = malloc(count + 1);
+	if (!str)
+		return (NULL);
+	if (n < 0)
 		str[0] = '-';
-	if(n == 0)
+	if (n == 0)
 		str[0] = '0';
 	str[count] = '\0';
 	while (n != 0)
 	{
 		count--;
-		digit = n%10;
+		digit = n % 10;
 		if (digit < 0)
 			digit = digit * -1;
-		str[count] = digit +'0';
-		n = n/10;
+		str[count] = digit + '0';
+		n = n / 10;
 	}
-	return(str); 
+	return (str);
 }

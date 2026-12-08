@@ -10,7 +10,6 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-
 #include "libft.h"
 
 static size_t	count_words(char const *s1, char c)
@@ -32,7 +31,7 @@ static size_t	count_words(char const *s1, char c)
 	return (count);
 }
 
-static char **free_words(char **dst, size_t j)
+static char	**free_words(char **dst, size_t j)
 {
 	while (j > 0)
 	{
@@ -40,40 +39,41 @@ static char **free_words(char **dst, size_t j)
 		free(dst[j]);
 	}
 	free(dst);
-	return(NULL);
+	return (NULL);
 }
+
 static char	*extract_word(char const *s, char c, size_t *i)
 {
 	size_t	start;
 
 	while (s[*i] && s[*i] == c)
-    		(*i)++;
+		(*i)++;
 	start = *i;
 	while (s[*i] && s[*i] != c)
-    	(*i)++;
-	return(ft_substr(s, start, *i - start));
+		(*i)++;
+	return (ft_substr(s, start, *i - start));
 }
 
 char	**ft_split(char const *s, char c)
 {
 	char	**dst;
 	size_t	count;
-    size_t i;
-	size_t j;
-    i = 0;
-	j = 0;
+	size_t	i;
+	size_t	j;
 
+	i = 0;
+	j = 0;
 	count = count_words(s, c);
 	dst = malloc((count + 1) * sizeof(char *));
-	if(!dst)
-    	return(NULL);
-	while(count>j)
+	if (!dst)
+		return (NULL);
+	while (count > j)
 	{
-		dst[j] = extract_word(s,  c, &i);
-		if(!dst[j])
-			return(free_words(dst,j));
+		dst[j] = extract_word(s, c, &i);
+		if (!dst[j])
+			return (free_words(dst, j));
 		j++;
-	}	
+	}
 	dst[j] = NULL;
-	return(dst);
+	return (dst);
 }

@@ -17,12 +17,8 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t len)
 	unsigned char		*d;
 	const unsigned char	*s;
 
-	if (!src)
-		return (0);
 	if (len == 0)
 		return (ft_strlen(src));
-	if (!dst)
-		return (0);
 	d = (unsigned char *)dst;
 	s = (const unsigned char *)src;
 	i = 0;
