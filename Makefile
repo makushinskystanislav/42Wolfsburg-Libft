@@ -40,6 +40,7 @@ SRC = ft_isalnum.c \
 	  ft_putstr_fd.c\
 	  ft_putendl_fd.c\
 	  ft_putnbr_fd.c\
+	  ft_lstnew.c\
 
 OBJ = $(SRC:.c=.o)
 
